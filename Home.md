@@ -1,1 +1,1 @@
-Welcome to the adfmp19-tripod wiki!
+adfmp19-tripod - приложение, которое поможет не завалить горизонт.
