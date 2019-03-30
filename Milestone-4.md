@@ -37,9 +37,9 @@
 
 ### Уменьшение сложности пользовательского интерфейса
 
-Количество пользовательских действий при использовании приложения является минимально возможным, в связи с чем доработка сложности использования не требуется.
+Количество пользовательских действий при использовании приложения является достаточным для комфортного взаимодействия пользователя с приложением, тем не менее сделать приложение более удобным можно автоматизировав процесс фотографирования. Сделать это можно следующим образом: когда отметка идеального горизонта совпадает с текущим горизонтом положения телефона происходит автоматическое фотографирование. Тем самым можно свести количество необходимых действий пользователя для создания фото к нулю. Стандартное приложение "камера" не обладает такой функциональностью, тем самым эта функциональность будет "изюминкой" приложения, отличающее его от приложения-конкурента.
 
 [screen_1]: https://github.com/backsapc/adfmp19-tripod/blob/master/images/1.jpg
-[screen_2]: https://github.com/backsapc/adfmp19-tripod/blob/master/images/2.jpg?raw=true
-[screen_3]: https://github.com/backsapc/adfmp19-tripod/blob/master/images/3.jpg?raw=true
-[screen_4]: https://github.com/backsapc/adfmp19-tripod/blob/master/images/4.jpg?raw=true
+[screen_2]: https://github.com/backsapc/adfmp19-tripod/blob/master/images/2.jpg
+[screen_3]: https://github.com/backsapc/adfmp19-tripod/blob/master/images/3.jpg
+[screen_4]: https://github.com/backsapc/adfmp19-tripod/blob/master/images/4.jpg
